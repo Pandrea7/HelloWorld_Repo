@@ -24,6 +24,8 @@ public class Main {
 		System.out.println(9==9);
 		System.out.println(5==7);
 		
+		System.out.println(5+7);
+		
 		System.out.println("Value of the pi approximately: " + Math.PI);
 		
 	}
